@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🍌 Banana Ripeness Classification
-### Phân loại độ chín của trái chuối bằng thị giác máy tính
+### Phân loại độ chín của quả chuối bằng thị giác máy tính
 
 **SVM · CNN · MobileNetV2**
 Từ một ảnh đầu vào đến dự đoán bốn giai đoạn chín.
